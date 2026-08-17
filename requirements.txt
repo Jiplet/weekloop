@@ -1,0 +1,5 @@
+# Runtime: only sync/sync.py needs this, to read weekloop.config.yaml.
+pyyaml>=6.0
+
+# Dev/test only.
+pytest>=8.0
